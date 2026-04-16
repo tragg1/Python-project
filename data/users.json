@@ -1,0 +1,24 @@
+[
+    {
+        "user_id": 1,
+        "username": "Туя",
+        "password": "ВААРКА",
+        "name": "Давтян В.К",
+        "birth_date": "11.01.2004",
+        "city": "Ереван",
+        "phone": "8-800-555-3-5-55",
+        "email": "ававав@hueta.ru",
+        "photo_path": "data\\users\\1\\photo.jpg"
+    },
+    {
+        "user_id": 2,
+        "username": "Nega",
+        "password": "chiken",
+        "name": "OBAMA",
+        "birth_date": "01.01.0001",
+        "city": "USA(AFRIKA)",
+        "phone": "10`-23810941604891654951239",
+        "email": "whitehouse@gmail.com",
+        "photo_path": "data\\users\\2\\photo.jpg"
+    }
+]
